@@ -185,3 +185,90 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+
+@media (max-width: 1024px) {
+  section {
+    padding: 70px 24px;
+  }
+
+  section h2 {
+    font-size: 2.1rem;
+  }
+
+  .hero {
+    padding: 80px 24px;
+  }
+
+  .agenda {
+    max-width: 100%;
+  }
+}
+
+/* Mobile landscape & small tablets (≤ 768px) */
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    padding: 100px 20px 80px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .info-bar {
+    padding: 30px 20px;
+    gap: 16px;
+  }
+
+  section {
+    padding: 60px 20px;
+  }
+
+  section h2 {
+    font-size: 1.9rem;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  /* Agenda stacks vertically */
+  .agenda-item {
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+  }
+
+  .agenda-item span {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile portrait (≤ 480px) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .cta {
+    padding: 12px 26px;
+    font-size: 0.95rem;
+  }
+
+  .info h3 {
+    font-size: 1.1rem;
+  }
+
+  .card h4 {
+    font-size: 1.15rem;
+  }
+
+  footer {
+    font-size: 0.85rem;
+    padding: 30px 16px;
+  }
+}
