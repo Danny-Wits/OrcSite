@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI-Ready Enterprises | Oracle Fusion ERP</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --oracle-red: #c74634;
+        --dark: #0f172a;
+        --gray: #64748b;
+        --light: #f8fafc;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(180deg, #020617, #0f172a);
+        color: white;
+        line-height: 1.6;
+      }
+
+      /* HERO */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 60px 20px;
+        background: radial-gradient(
+          circle at top,
+          rgba(199, 70, 52, 0.25),
+          transparent 60%
+        );
+      }
+
+      .hero h1 {
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        font-weight: 800;
+        margin-bottom: 20px;
+      }
+
+      .hero h1 span {
+        color: var(--oracle-red);
+      }
+
+      .hero p {
+        max-width: 800px;
+        margin: 0 auto 30px;
+        color: #cbd5f5;
+        font-size: 1.1rem;
+      }
+
+      .cta {
+        display: inline-block;
+        padding: 14px 36px;
+        background: var(--oracle-red);
+        color: white;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .cta:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 20px 40px rgba(199, 70, 52, 0.35);
+      }
+
+      /* INFO BAR */
+      .info-bar {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        background: #020617;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .info h3 {
+        color: var(--oracle-red);
+        font-size: 1.3rem;
+        margin-bottom: 8px;
+      }
+
+      .info p {
+        color: var(--gray);
+      }
+
+      /* SECTION */
+      section {
+        padding: 80px 20px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      section h2 {
+        font-size: 2.4rem;
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      /* FEATURES */
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.03);
+        padding: 30px;
+        border-radius: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+      }
+
+      .card h4 {
+        color: var(--oracle-red);
+        margin-bottom: 12px;
+        font-size: 1.3rem;
+      }
+
+      .card p {
+        color: #cbd5f5;
+      }
+
+      /* AGENDA */
+      .agenda {
+        max-width: 800px;
+        margin: auto;
+      }
+
+      .agenda-item {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .agenda-item span {
+        color: var(--oracle-red);
+        font-weight: 600;
+      }
+
+      /* VIDEO */
+      .video-wrapper {
+        position: relative;
+        padding-top: 56.25%;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+      }
+
+      .video-wrapper iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #020617;
+        padding: 40px 20px;
+        text-align: center;
+        color: var(--gray);
+        font-size: 0.9rem;
+      }
+
+      /* FADE ANIMATION */
+      .fade {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s ease;
+      }
+
+      .fade.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <h1>
+          AI-Ready Enterprises<br /><span>Driving Digital Transformation</span>
+        </h1>
+        <p>
+          Discover how Oracle Fusion Cloud Applications powered by Generative AI
+          are transforming Finance, SCM, and Enterprise Operations.
+        </p>
+        <a href="#agenda" class="cta">Reserve Your Seat</a>
+      </div>
+    </div>
+
+    <!-- INFO BAR -->
+    <div class="info-bar">
+      <div class="info">
+        <h3>Date</h3>
+        <p>28 January 2026</p>
+      </div>
+      <div class="info">
+        <h3>Time</h3>
+        <p>9:30 AM – 3:00 PM</p>
+      </div>
+      <div class="info">
+        <h3>Location</h3>
+        <p>Hilton Riyadh Olaya, KSA</p>
+      </div>
+      <div class="info">
+        <h3>Audience</h3>
+        <p>C-Level Executives</p>
+      </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section class="fade">
+      <h2>Why Attend?</h2>
+      <div class="features">
+        <div class="card">
+          <h4>Unified ERP & SCM</h4>
+          <p>
+            Break silos with a single cloud platform and shared data model for
+            finance, HR, sourcing, and supply chain.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Embedded Generative AI</h4>
+          <p>
+            Experience predictive insights, automation, and AI agents directly
+            within Oracle Fusion Applications.
+          </p>
+        </div>
+        <div class="card">
+          <h4>Executive Insights</h4>
+          <p>
+            Learn from Oracle experts and customers driving AI-led enterprise
+            transformation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="fade">
+      <h2>Oracle AI for Fusion Applications</h2>
+      <div class="video-wrapper">
+        <iframe src="https://youtu.be/Bs2eJplWz14" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section id="agenda" class="fade">
+      <h2>Event Agenda</h2>
+      <div class="agenda">
+        <div class="agenda-item">
+          <span>09:30 – 10:00</span> Registration & Networking
+        </div>
+        <div class="agenda-item">
+          <span>10:00 – 10:20</span> Welcome by Oracle
+        </div>
+        <div class="agenda-item">
+          <span>10:20 – 10:40</span> AI-Powered Oracle Fusion Keynote
+        </div>
+        <div class="agenda-item">
+          <span>10:40 – 11:15</span> Unifying ERP & SCM
+        </div>
+        <div class="agenda-item">
+          <span>11:15 – 11:30</span> Coffee Break & Prayer
+        </div>
+        <div class="agenda-item">
+          <span>11:30 – 12:15</span> Customer Panel – Upsource Solutions
+        </div>
+        <div class="agenda-item">
+          <span>12:15 – 01:00</span> Partner Spotlight
+        </div>
+        <div class="agenda-item"><span>01:00 – 01:15</span> Q&A & Closing</div>
+        <div class="agenda-item">
+          <span>01:15 – 03:00</span> Lunch & Networking
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 Oracle | AI-Ready Enterprises – Driving Digital Transformation
+    </footer>
+
+    <script>
+      const faders = document.querySelectorAll(".fade");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      faders.forEach((fade) => observer.observe(fade));
+    </script>
+  </body>
+</html>
